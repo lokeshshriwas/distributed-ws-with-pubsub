@@ -1,0 +1,26 @@
+# Ignore all files with a specific extension
+*.log
+*.tmp
+*.bak
+
+# Ignore specific files by name
+config.local.js
+.env
+
+# Ignore entire directories
+node_modules/
+build/
+dist/
+temp/
+
+# Ignore files or directories at any level using double asterisk
+**/cache/
+**/*.DS_Store
+
+# Negate a previously ignored pattern (include a specific file)
+# Example: Ignore all .log files except important.log
+*.log
+!important.log
+
+# Comments start with a hash symbol (#)
+# Blank lines are ignored and used for readability
